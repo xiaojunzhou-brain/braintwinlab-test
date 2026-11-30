@@ -1,0 +1,18 @@
+# Local settings and generated computation outputs
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+.codex/
+.vscode/
+data/
+results/
+outputs/
+logs/
+networks/*.npz
+*.npy
+*.npz
+*.h5
+slurm-*.out
